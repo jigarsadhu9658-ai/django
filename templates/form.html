@@ -1,0 +1,7 @@
+<form method='post' action="/process" enctype="multipart/form-data"> 
+    {% csrf_token %}
+    name : <input type='text' name="txt1">
+    file : <input type='file' name='file123'>
+    <input type='submit'>
+</form>
+
